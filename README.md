@@ -1,6 +1,6 @@
 <div align="center">
 
-# $\color{#3273dc}{\textsf{\textbf{AIMold}}}$: An Autonomous AI-based Pipeline <br> for Complex Mold Design
+  <h1>AIMold: An Autonomous AI-based Pipeline <br> for Complex Mold Design</h1>
 
 <!-- Badges -->
 <p>
