@@ -1,14 +1,28 @@
-# AIMold
+<div align="center">
 
-Code and Dataset for the ECCV 2026 paper: "AIMold: An Autonomous AI-based Pipeline for Complex Mold Design".
+# $\color{#3273dc}{\textsf{\textbf{AIMold}}}$: An Autonomous AI-based Pipeline <br> for Complex Mold Design
 
-## Overview
-
-**TL;DR:** Turn a CAD model into a manufacturing-ready injection-mold assembly.
-
-<p align="center">
-  <img src="assets/teaser.jpg" width="100%">
+<!-- Badges -->
+<p>
+  <a href="https://tb2-sy.github.io/aimold/">
+    <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv Paper">
+  </a>
+  <a href="https://tb2-sy.github.io/aimold/">
+    <img src="https://img.shields.io/badge/Project-Website-33728e.svg" alt="Project Website">
+  </a>
 </p>
+
+<!-- TL;DR Box -->
+<div style="background-color: rgba(0, 0, 0, 0.05); border-radius: 8px; padding: 10px; display: inline-block; margin: 10px 0;">
+  <strong>TL;DR:</strong> Turn a CAD model into a manufacturing-ready injection-mold assembly.
+</div>
+
+<br>
+
+<!-- Teaser Image -->
+<img src="assets/teaser.jpg" width="100%" alt="AIMold Teaser">
+
+</div>
 
 Given a single-body CAD part ($\color{#3d84ba}{\textsf{\textbf{blue}}}$), **AIMold** automatically generates a complete,
 manufacturing-ready injection-mold assembly — auxiliary components ($\color{#d4c118}{\textsf{\textbf{yellow}}}$) and
