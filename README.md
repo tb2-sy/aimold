@@ -4,7 +4,7 @@
 
 <!-- Badges -->
 <p>
-  <a href="https://tb2-sy.github.io/aimold/">
+  <a href="https://arxiv.org/pdf/2608.00800">
     <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv Paper">
   </a>
   <a href="https://tb2-sy.github.io/aimold/">
